@@ -1,6 +1,7 @@
 {
   "name": "my-portfolio",
   "version": "0.1.0",
+  "homepage": "https://Nawriz26.github.io/Assignment-4",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
@@ -25,7 +26,9 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "dev": "nodemon server.js",
-    "server": "node server.js"
+    "server": "node server.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build -r https://github.com/Nawriz26/Assignment-4.git"
   },
   "eslintConfig": {
     "extends": [
@@ -51,6 +54,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "nodemon": "^3.1.10"
   }
 }
